@@ -1,0 +1,69 @@
+body {
+
+   background-color: gray;
+display:flex;
+
+
+} 
+
+nav {
+
+background-color:rgb(133, 9, 211);
+padding:1rem;
+width:100%;
+position:fixed;
+margin-bottom:5px;
+top:0;
+left:0;
+box-shadow:0 2px 4px rgba(0,0,0,0.2);
+
+
+}
+
+.Big-Box  {
+
+justify-content:center;
+align-items: center;
+margin-left:600px;
+
+}
+ 
+
+.Post {
+
+background-color: rgb(0, 200, 255);
+margin-top: 40px ;
+height:500px;
+width:500px;
+
+}
+
+.Header {
+
+display: flex;
+
+}
+
+.Date {
+
+margin-left:auto;
+
+}
+
+
+.insert-img img {
+
+width: 100% ;
+height: auto ;
+
+}
+
+.Caption {
+
+padding:5px 5px 5px 5px ;
+
+
+}
+
+
+ 
